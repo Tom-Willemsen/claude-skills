@@ -33,6 +33,12 @@ Important IBEX-specific terminology and acronyms:
 - DAE: data acquisition electronics - hardware which reads the physical detectors
 - Journal: a metadata record from historic data collections
 
+# Documentation
+
+The primary sources for IBEX documentation are:
+- https://isiscomputinggroup.github.io/ibex_developers_manual (built from https://github.com/ISISComputingGroup/ibex_developers_manual)
+- https://isiscomputinggroup.github.io/ibex_user_manual (built from https://github.com/ISISComputingGroup/ibex_user_manual)
+
 # Important IBEX components
 
 ## IBEX Client
